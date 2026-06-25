@@ -1,0 +1,624 @@
+{
+  "_comment": "Synthetic dataset for M603 scheduler project. 12 classes, 8 rooms, 5 professors, 5 student groups. Designed so conflict edges exist via both shared professors and shared student groups, giving all four algorithm stages meaningful work to do.",
+  "rooms": [
+    {
+      "room_id": "D003",
+      "campus": "Berlin",
+      "capacity": 46
+    },
+    {
+      "room_id": "D004",
+      "campus": "Berlin",
+      "capacity": 77
+    },
+    {
+      "room_id": "D005",
+      "campus": "Berlin",
+      "capacity": 34
+    },
+    {
+      "room_id": "D104",
+      "campus": "Berlin",
+      "capacity": 36
+    },
+    {
+      "room_id": "D105 (PC Labor)",
+      "campus": "Berlin",
+      "capacity": 31
+    },
+    {
+      "room_id": "D207",
+      "campus": "Berlin",
+      "capacity": 22
+    },
+    {
+      "room_id": "D208",
+      "campus": "Berlin",
+      "capacity": 41
+    },
+    {
+      "room_id": "D303",
+      "campus": "Berlin",
+      "capacity": 37
+    },
+    {
+      "room_id": "D304",
+      "campus": "Berlin",
+      "capacity": 53
+    },
+    {
+      "room_id": "D305",
+      "campus": "Berlin",
+      "capacity": 42
+    },
+    {
+      "room_id": "P003",
+      "campus": "Potsdam",
+      "capacity": 35
+    },
+    {
+      "room_id": "P006",
+      "campus": "Potsdam",
+      "capacity": 50
+    },
+    {
+      "room_id": "P007",
+      "campus": "Potsdam",
+      "capacity": 36
+    },
+    {
+      "room_id": "P008",
+      "campus": "Potsdam",
+      "capacity": 36
+    },
+    {
+      "room_id": "P009",
+      "campus": "Potsdam",
+      "capacity": 23
+    },
+    {
+      "room_id": "P010",
+      "campus": "Potsdam",
+      "capacity": 34
+    },
+    {
+      "room_id": "P011",
+      "campus": "Potsdam",
+      "capacity": 30
+    },
+    {
+      "room_id": "P012",
+      "campus": "Potsdam",
+      "capacity": 36
+    },
+    {
+      "room_id": "P013 (Auditorium)",
+      "campus": "Potsdam",
+      "capacity": 60
+    },
+    {
+      "room_id": "P014 (MacPool)",
+      "campus": "Potsdam",
+      "capacity": 25
+    }
+  ],
+  "professors": [
+    {
+      "professor_id": "INT_Ahmad",
+      "name": "Ahmad",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Alexandru",
+      "name": "Alexandru",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Ayman",
+      "name": "Ayman",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Behrooz",
+      "name": "Behrooz",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Carsten",
+      "name": "Carsten",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Daniel",
+      "name": "Daniel",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Ghadeer",
+      "name": "Ghadeer",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Gisela",
+      "name": "Gisela",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Horam",
+      "name": "Horam",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Malte",
+      "name": "Malte",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Mazhar",
+      "name": "Mazhar",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Madhavi",
+      "name": "Mohammad Madhavi",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Reza",
+      "name": "Reza",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Sami",
+      "name": "Sami",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Sara",
+      "name": "Sara",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Tanvir",
+      "name": "Tanvir",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Tilmann",
+      "name": "Tilmann",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Vahab",
+      "name": "Vahab",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Vally",
+      "name": "Vally",
+      "type": "internal"
+    },
+    {
+      "professor_id": "INT_Varun",
+      "name": "Varun",
+      "type": "internal"
+    },
+    {
+    "professor_id": "FRL_Alexander",
+    "name": "Alexander",
+    "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Yasmin",
+      "name": "Yasmin",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Leila",
+      "name": "Leila",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Farid",
+      "name": "Farid",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Jonathan",
+      "name": "Jonathan",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Marcel",
+      "name": "Marcel",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Elena",
+      "name": "Elena",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Michael_Brown",
+      "name": "Michael Brown",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Omar",
+      "name": "Omar",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Samira",
+      "name": "Samira",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_David",
+      "name": "David",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Karim",
+      "name": "Karim",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Hassan",
+      "name": "Hassan",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Reza",
+      "name": "Reza",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Lina",
+      "name": "Lina",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Naomi",
+      "name": "Naomi",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_James",
+      "name": "James",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Andreas",
+      "name": "Andreas",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Charlotte_Green",
+      "name": "Charlotte Green",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Thomas",
+      "name": "Thomas",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Rajesh",
+      "name": "Rajesh",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Stefan_Muller",
+      "name": "Stefan Müller",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Lukas",
+      "name": "Lukas",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Vikram",
+      "name": "Vikram",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Andreas_Keller",
+      "name": "Andreas Keller",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Nikos",
+      "name": "Nikos",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Hossein_Rahimi",
+      "name": "Hossein Rahimi",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Parisa",
+      "name": "Parisa",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Sophia",
+      "name": "Sophia",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Hamid",
+      "name": "Hamid",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Kaveh",
+      "name": "Kaveh",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Arash",
+      "name": "Arash",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Farhad",
+      "name": "Farhad",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Matthias",
+      "name": "Matthias",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Bilal",
+      "name": "Bilal",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Anil",
+      "name": "Anil",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Shirin",
+      "name": "Shirin",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Minh",
+      "name": "Minh",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Patricia",
+      "name": "Patricia",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Laurent",
+      "name": "Laurent",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Mohammad_Rezaei",
+      "name": "Mohammad Rezaei",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Samuel",
+      "name": "Samuel",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Rebecca",
+      "name": "Rebecca",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Laura",
+      "name": "Laura",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Ahmed_Khan",
+      "name": "Ahmed Khan",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Sabine",
+      "name": "Sabine",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Kelvin",
+      "name": "Kelvin",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Viktoria",
+      "name": "Viktoria",
+      "type": "freelancer"
+    },
+    {
+      "professor_id": "FRL_Bao",
+      "name": "Bao",
+      "type": "freelancer"
+    }
+  ],
+  "student_groups": [
+    {
+      "group_id": "GRP_CS1",
+      "description": "Year 1 Computer Science",
+      "classes": [
+        "CS101",
+        "MATH101",
+        "ENG101"
+      ]
+    },
+    {
+      "group_id": "GRP_CS2",
+      "description": "Year 2 Computer Science",
+      "classes": [
+        "CS201",
+        "MATH201",
+        "PHY201"
+      ]
+    },
+    {
+      "group_id": "GRP_BUS1",
+      "description": "Year 1 Business",
+      "classes": [
+        "BUS101",
+        "ECON101",
+        "ENG101"
+      ]
+    },
+    {
+      "group_id": "GRP_BUS2",
+      "description": "Year 2 Business",
+      "classes": [
+        "BUS201",
+        "ECON201",
+        "STAT201"
+      ]
+    },
+    {
+      "group_id": "GRP_DATA1",
+      "description": "Year 1 Data Science",
+      "classes": [
+        "MATH101",
+        "STAT101",
+        "CS101"
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "class_id": "CS101",
+      "title": "Intro to Programming",
+      "enrolled_students": 40,
+      "professor_id": "INT_Ahmad",
+      "campus": "Berlin",
+      "student_groups": [
+        "GRP_CS1",
+        "GRP_DATA1"
+      ]
+    },
+    {
+      "class_id": "CS201",
+      "title": "Data Structures",
+      "enrolled_students": 30,
+      "professor_id": "INT_Ahmad",
+      "campus": "Berlin",
+      "student_groups": [
+        "GRP_CS2"
+      ]
+    },
+    {
+      "class_id": "MATH101",
+      "title": "Intro to Mathematics",
+      "enrolled_students": 45,
+      "professor_id": "INT_Sara",
+      "campus": "Berlin",
+      "student_groups": [
+        "GRP_CS1",
+        "GRP_DATA1"
+      ]
+    },
+    {
+      "class_id": "MATH201",
+      "title": "Linear Algebra",
+      "enrolled_students": 28,
+      "professor_id": "INT_Sara",
+      "campus": "Berlin",
+      "student_groups": [
+        "GRP_CS2"
+      ]
+    },
+    {
+      "class_id": "ENG101",
+      "title": "Academic English",
+      "enrolled_students": 35,
+      "professor_id": "FRL_Charlotte_Green",
+      "campus": "Berlin",
+      "student_groups": [
+        "GRP_CS1",
+        "GRP_BUS1"
+      ]
+    },
+    {
+      "class_id": "BUS101",
+      "title": "Intro to Business",
+      "enrolled_students": 38,
+      "professor_id": "INT_Tanvir",
+      "campus": "Potsdam",
+      "student_groups": [
+        "GRP_BUS1"
+      ]
+    },
+    {
+      "class_id": "BUS201",
+      "title": "Marketing Fundamentals",
+      "enrolled_students": 25,
+      "professor_id": "INT_Tanvir",
+      "campus": "Potsdam",
+      "student_groups": [
+        "GRP_BUS2"
+      ]
+    },
+    {
+      "class_id": "ECON101",
+      "title": "Microeconomics",
+      "enrolled_students": 42,
+      "professor_id": "FRL_James",
+      "campus": "Potsdam",
+      "student_groups": [
+        "GRP_BUS1"
+      ]
+    },
+    {
+      "class_id": "ECON201",
+      "title": "Macroeconomics",
+      "enrolled_students": 22,
+      "professor_id": "FRL_James",
+      "campus": "Potsdam",
+      "student_groups": [
+        "GRP_BUS2"
+      ]
+    },
+    {
+      "class_id": "STAT101",
+      "title": "Intro to Statistics",
+      "enrolled_students": 32,
+      "professor_id": "INT_Sara",
+      "campus": "Berlin",
+      "student_groups": [
+        "GRP_DATA1"
+      ]
+    },
+    {
+      "class_id": "STAT201",
+      "title": "Applied Statistics",
+      "enrolled_students": 20,
+      "professor_id": "FRL_Charlotte_Green",
+      "campus": "Berlin",
+      "student_groups": [
+        "GRP_BUS2"
+      ]
+    },
+    {
+      "class_id": "PHY201",
+      "title": "Applied Physics",
+      "enrolled_students": 18,
+      "professor_id": "INT_Tanvir",
+      "campus": "Potsdam",
+      "student_groups": [
+        "GRP_CS2"
+      ]
+    }
+  ]
+}
